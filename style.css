@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2em;
+}
+
+/* Row container */
+.row {
+  width: 100%;
+  overflow: hidden; /* clear floats */
+}
+
+/* Sections */
+section {
+  position: relative;
+  border: 1px solid black;
+  padding: 50px 20px 20px 20px; /* push text below title */
+  margin: 10px;
+  color: #000;
+}
+
+/* Section Titles */
+section .title {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 1px solid black;
+  padding: 5px 15px;
+  font-weight: bold;
+  font-size: 1.25em;
+  color: #fff;
+}
+
+/* Section background colors */
+#chicken { background-color: #fce4e4; }
+#beef { background-color: #e4f9f0; }
+#sushi { background-color: #e4ecf9; }
+
+/* Section title background colors */
+#chicken .title { background-color: #e74c3c; }
+#beef .title { background-color: #27ae60; }
+#sushi .title { background-color: #2980b9; }
+
+/* Desktop (≥992px) */
+@media (min-width: 992px) {
+  .col-lg-4 {
+    float: left;
+    width: 33.33%;
+  }
+}
+
+/* Tablet (768px–991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .col-md-6 {
+    float: left;
+    width: 50%;
+  }
+  .col-md-12 {
+    float: left;
+    width: 100%;
+  }
+}
+
+/* Mobile (≤767px) */
+@media (max-width: 767px) {
+  .col-sm-12 {
+    float: left;
+    width: 100%;
+  }
+}
+
+/* Ensure text does not overlap titles */
+section p {
+  margin-top: 20px;
+}
